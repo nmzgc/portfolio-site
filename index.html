@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nao_dev | 業務自動化・ツール開発</title>
+  <meta name="description" content="面倒な手作業を、仕組みに変える。Python、Excel VBA、Google Apps Scriptなどで業務自動化とツール開発を行うエンジニア、nao_devのポートフォリオです。">
+  <meta name="theme-color" content="#050508">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="nao_dev | 業務自動化・ツール開発">
+  <meta property="og:description" content="面倒な手作業を、仕組みに変える。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23050508'/%3E%3Cpath d='M8 24V8l16 16V8' fill='none' stroke='%2322e1ff' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Murecho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="wordmark" href="#top">nao_dev</a>
+      <nav aria-label="ページ内メニュー">
+        <ul class="site-nav">
+          <li><a href="#about">スキル</a></li>
+          <li><a href="#works">実績</a></li>
+          <li><a href="#services">サービス</a></li>
+          <li><a href="#contact">相談</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <h1>面倒な手作業を、<br>仕組みに変える。</h1>
+          <p class="hero__lead">CSVの集計、Excelへの転記、予約の管理。毎回くり返している作業を、ボタンひとつで動くツールにします。</p>
+          <div class="actions">
+            <a class="button button--primary" href="#contact">相談する</a>
+            <a class="button" href="#works">実績を見る</a>
+          </div>
+        </div>
+
+        <figure class="sorter" id="sorter">
+          <div class="sorter__sheet" role="img" aria-label="日付や金額の書き方が違う売上データが、1枚の表に揃う様子">
+            <span class="cell cell--head" style="--x:-14px;--y:-34px;--r:-7deg"><i>売上日</i><b>日付</b></span>
+            <span class="cell cell--head" style="--x:22px;--y:46px;--r:9deg"><i>品名</i><b>商品</b></span>
+            <span class="cell cell--head cell--num" style="--x:-30px;--y:-22px;--r:5deg"><i>売上額</i><b>金額</b></span>
+
+            <span class="cell" style="--x:34px;--y:30px;--r:11deg"><i>4月1日</i><b>2026-04-01</b></span>
+            <span class="cell" style="--x:-46px;--y:-40px;--r:-12deg"><i>ノート(A5)</i><b>ノート</b></span>
+            <span class="cell cell--num" style="--x:6px;--y:38px;--r:-6deg"><i>1,200円</i><b>1,200</b></span>
+
+            <span class="cell" style="--x:-10px;--y:42px;--r:-9deg"><i>2026/4/2</i><b>2026-04-02</b></span>
+            <span class="cell" style="--x:40px;--y:12px;--r:7deg"><i>ﾍﾟﾝ</i><b>ペン</b></span>
+            <span class="cell cell--num" style="--x:-34px;--y:34px;--r:13deg"><i>¥480</i><b>480</b></span>
+
+            <span class="cell" style="--x:26px;--y:30px;--r:6deg"><i>20260403</i><b>2026-04-03</b></span>
+            <span class="cell" style="--x:-28px;--y:-8px;--r:-14deg"><i>ふせん</i><b>付箋</b></span>
+            <span class="cell cell--num" style="--x:10px;--y:26px;--r:-10deg"><i>360 円</i><b>360</b></span>
+
+            <span class="cell cell--total">合計</span>
+            <span class="cell cell--total cell--num cell--sum">2,040</span>
+          </div>
+          <figcaption>
+            <span>書き方の違う売上データを、1枚の表に。（サンプルデータ）</span>
+            <button class="sorter__toggle" id="sorter-toggle" type="button" hidden>ばらす</button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About / Skills -->
+    <section class="section" id="about">
+      <div class="wrap about">
+        <div class="about__intro reveal">
+          <h2>つくる前に、<br>いまの手順を聞きます。</h2>
+          <p>nao_devです。エンジニア歴10年目、業務自動化とツール開発をしています。</p>
+          <p>自動化で大事なのは、使う人が迷わず動かせることです。普段の作業の流れを確認し、画面や出力の形まで含めて設計します。</p>
+
+          <h3>稼働について</h3>
+          <dl class="facts">
+            <div><dt>時間帯</dt><dd>平日夜・週末が中心</dd></div>
+            <div><dt>稼働量</dt><dd>週10〜20時間</dd></div>
+            <div><dt>働き方</dt><dd>フルリモート</dd></div>
+            <div><dt>Web会議</dt><dd>平日夜・週末に対応</dd></div>
+          </dl>
+        </div>
+
+        <div class="about__skills reveal">
+          <h3>業務データとデスクトップツール</h3>
+          <ul class="skills">
+            <li><strong>Python</strong><span>データ処理、業務ツールの開発</span></li>
+            <li><strong>openpyxl</strong><span>Excelファイルの読み書き</span></li>
+            <li><strong>Tkinter</strong><span>デスクトップアプリの画面</span></li>
+            <li><strong>Excel VBA</strong><span>Excel内の作業の自動化</span></li>
+            <li><strong>C#</strong><span>デスクトップアプリの開発</span></li>
+          </ul>
+          <h3>Webサービスとの連携</h3>
+          <ul class="skills">
+            <li><strong>Google Apps Script</strong><span>Googleカレンダーなどとの連携</span></li>
+            <li><strong>WordPress REST API</strong><span>記事投稿の自動化</span></li>
+            <li><strong>JavaScript</strong><span>Webページの動きの実装</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section" id="works">
+      <div class="wrap">
+        <h2 class="reveal">実績</h2>
+        <div class="works">
+
+          <article class="card card--wide reveal">
+            <div class="card__body">
+              <h3>csv-automation</h3>
+              <p>複数の売上CSVを検証・集計し、Excelに出力するデスクトップアプリです。列名や列順が違うCSVも、画面上で対応付けてまとめられます。</p>
+              <ul class="tags" aria-label="使用技術"><li>Python</li><li>Tkinter</li><li>openpyxl</li></ul>
+              <a class="card__link" href="https://github.com/nmzgc/csv-automation" target="_blank" rel="noopener noreferrer">csv-automationをGitHubで見る<span class="visually-hidden">（新しいタブで開きます）</span></a>
+            </div>
+            <div class="demo demo--flow" aria-hidden="true">
+              <ul><li>店舗A.csv</li><li>店舗B.csv</li><li>店舗C.csv</li></ul>
+              <svg viewBox="0 0 80 120" preserveAspectRatio="none"><path d="M0 20C45 20 35 60 80 60M0 60H80M0 100C45 100 35 60 80 60"/></svg>
+              <p>集計結果.xlsx</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="demo demo--slots" aria-hidden="true">
+              <span>10:00</span><span class="is-busy">10:15</span><span class="is-busy">10:30</span><span class="is-busy">10:45</span>
+              <span>11:00</span><span class="is-picked">11:15</span><span>11:30</span><span>11:45</span>
+            </div>
+            <div class="card__body">
+              <h3>gas-booking-demo</h3>
+              <p>Googleカレンダーと連動する予約フォームのデモです。空き時間を15分刻みで表示し、予約が重ならないよう、送信時にも空き状況を確認します。</p>
+              <ul class="tags" aria-label="使用技術"><li>Google Apps Script</li><li>Google Calendar</li><li>HTML</li></ul>
+              <a class="card__link" href="https://github.com/nmzgc/gas-booking-demo" target="_blank" rel="noopener noreferrer">gas-booking-demoをGitHubで見る<span class="visually-hidden">（新しいタブで開きます）</span></a>
+            </div>
+          </article>
+
+          <article class="card card--soon reveal">
+            <div class="demo demo--post" aria-hidden="true">
+              <p>記事.md</p>
+              <ul><li>下書き</li><li>予約</li><li>公開</li></ul>
+            </div>
+            <div class="card__body">
+              <h3>ブログ自動投稿ツール</h3>
+              <p>MarkdownやCSVで用意した記事を、WordPressに下書き・予約・公開で投稿するツールです。画面操作で使える買い切りのexeとして開発しています。</p>
+              <ul class="tags" aria-label="使用技術"><li>WordPress REST API</li></ul>
+              <p class="status">開発中（Coming Soon）</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <h2 class="reveal">お手伝いできること</h2>
+        <ul class="services reveal">
+          <li>
+            <h3>CSV・Excel作業の自動化</h3>
+            <p>複数ファイルの集計、転記、データの確認、決まった形式での出力をまとめて自動化します。</p>
+            <p class="services__tech">Python、openpyxl、Excel VBA</p>
+          </li>
+          <li>
+            <h3>デスクトップツールの開発</h3>
+            <p>CSVやExcelの処理を、コマンド操作なしで実行できる画面付きのツールにします。</p>
+            <p class="services__tech">Python、Tkinter</p>
+          </li>
+          <li>
+            <h3>予約フォーム・カレンダー連携</h3>
+            <p>Google Apps Scriptを使い、Googleカレンダーと連動する予約フォームや空き時間の確認機能を作ります。</p>
+            <p class="services__tech">Google Apps Script</p>
+          </li>
+          <li>
+            <h3>WordPress投稿の自動化</h3>
+            <p>MarkdownやCSVで用意した原稿を、WordPressに下書き・予約・公開する仕組みについてご相談いただけます。</p>
+            <p class="services__tech">Python、WordPress REST API</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap reveal">
+        <h2>その作業、<br>仕組みにできるか聞いてください。</h2>
+        <p>「毎月この集計を手でやっている」くらいの段階で大丈夫です。いまの手順と困っていることを、クラウドワークスからお知らせください。</p>
+        <div class="actions">
+          <a class="button button--primary" href="https://crowdworks.jp/public/employees/7348222" target="_blank" rel="noopener noreferrer">クラウドワークスで相談する<span class="visually-hidden">（新しいタブで開きます）</span></a>
+          <a class="button" href="https://github.com/nmzgc" target="_blank" rel="noopener noreferrer">GitHubを見る<span class="visually-hidden">（新しいタブで開きます）</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><small>© nao_dev</small></div>
+  </footer>
+</body>
+</html>
